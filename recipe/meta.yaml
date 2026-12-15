@@ -1,5 +1,5 @@
 {% set name = "amazon-sagemaker-sql-magic" %}
-{% set version = "0.2.0" %}
+{% set version = "0.2.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,13 +7,13 @@ package:
 
 source:
   # Uncomment the next line and remove the hard coded url in any releases above 0.1.3. We should follow the url pattern not the hardcoded link.
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 4ac40526c844c53b54eb71e4d58346da747ba5cb5430af10abf36b7405662db1
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 707832a9a4e0a6f81b6b0b5a1377f3048d26e74d7a6d2d36c4101c9a04cf071f
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   host:
